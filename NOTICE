@@ -1,0 +1,11 @@
+workflow-forge
+Copyright (c) 2026 云沫 (HorizonCloudy)
+
+本仓派生自同一作者的 plugin-forge 与 coopanion-forge 专家团范式
+(https://github.com/HorizonCloudy/plugin-forge, https://github.com/HorizonCloudy/coopanion-forge),
+二者均为 MIT 许可。派生方式是:保留通用的团队宪法、工作流、证据纪律、安全门禁与交付自检,
+移除平台专有规则(Coopanion/Cortico 与 N.E.K.O 的清单、入口、能力面与市场规则),
+并改写为平台无关的通用范式。
+
+本仓的脚本与参考文档中,凡来自上述上游的文件均保留 MIT 授权条款,不另行附加限制。
+不同文件的具体来源见其文件头注释。

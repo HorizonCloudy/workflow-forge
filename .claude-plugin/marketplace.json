@@ -1,0 +1,17 @@
+{
+  "name": "workflow-forge-suite",
+  "owner": {
+    "name": "云朵",
+    "url": "https://github.com/HorizonCloudy"
+  },
+  "description": "通用 Workflow 专家团:一个团队,一套工作流纪律。",
+  "plugins": [
+    {
+      "name": "workflow-forge",
+      "source": "./",
+      "description": "通用 Workflow 专家团,平台无关;Coopanion/Cortico 与 N.E.K.O 任务路由到各自的专家团。",
+      "category": "engineering",
+      "keywords": ["workflow", "multi-agent", "contract-first", "anti-slop", "tdd"]
+    }
+  ]
+}

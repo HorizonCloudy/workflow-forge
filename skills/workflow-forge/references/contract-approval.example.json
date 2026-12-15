@@ -1,0 +1,20 @@
+{
+  "schema": "workflow-forge/contract-approval@1",
+  "task": "做一个通用的交付物（示例）",
+  "platform": "target-host@0.0.0",
+  "decision": "approved",
+  "verdict": "裁决：准奏。目标平台的能力面逐条核过并标 [FACT] 或 [未核验]；方案没有要求平台做不到的入口或能力；交付物类型判对；五要素齐备（定位 / 入口 / 数据 / 依赖 / 验收 + 失败降级）。",
+  "plan_file": "PLAN.md",
+  "plan_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope": [
+    "src/**",
+    "package.json",
+    "tests/**"
+  ],
+  "issued_by": "workflow-forge-contract",
+  "issued_at": "2026-12-15T10:30:00+08:00",
+  "expires_at": "2027-06-30T10:30:00+08:00",
+  "verify_commands": [
+    "node --version"
+  ]
+}

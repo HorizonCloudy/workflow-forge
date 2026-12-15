@@ -1,0 +1,20 @@
+{
+  "name": "workflow-forge",
+  "version": "0.1.0",
+  "description": "通用 Workflow 专家团(1 主理人 + 13 专家):契约先行 + 先搜后建 + TDD + 极简 + 安全门禁 + 运行时验证;平台专属任务路由到 coopanion-forge(Cortico/Coopanion)与 plugin-forge(N.E.K.O)。",
+  "author": {
+    "name": "云朵",
+    "email": "HorizonCloudy@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/HorizonCloudy",
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "multi-agent",
+    "contract-first",
+    "ste100",
+    "anti-slop",
+    "tdd",
+    "security"
+  ]
+}

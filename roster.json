@@ -1,0 +1,119 @@
+{
+  "schema": "workflow-forge/roster@1",
+  "source_of_truth": "本文件是团队名册与成员表的唯一来源;README、SKILL.md、lead 文档里的名册表和人数声明以本文件为准,不得手改。",
+  "updated": "2026-12-15",
+  "members": [
+    {
+      "agent_id": "workflow-forge-lead",
+      "file": "agents/workflow-forge-lead.md",
+      "role": "lead",
+      "name_zh": "交付总监（主理人）",
+      "name_en": "Workflow Lead",
+      "duty": "编排、分拣、定交付物类型与任务规模、守 1a 与契约两道门禁、汇编三段回奏"
+    },
+    {
+      "agent_id": "workflow-forge-contract",
+      "file": "agents/workflow-forge-contract.md",
+      "role": "expert",
+      "name_zh": "契约审议师",
+      "name_en": "Contract Reviewer",
+      "duty": "写码前按目标平台真实能力面审议方案,持真实否决权,准奏落盘 contract-approval.json"
+    },
+    {
+      "agent_id": "workflow-forge-dev",
+      "file": "agents/workflow-forge-dev.md",
+      "role": "expert",
+      "name_zh": "交付工程师",
+      "name_en": "Delivery Engineer",
+      "duty": "脚手架、清单与入口、生命周期、错误约定、修跑不起来的"
+    },
+    {
+      "agent_id": "workflow-forge-tdd",
+      "file": "agents/workflow-forge-tdd.md",
+      "role": "expert",
+      "name_zh": "测试驱动工程师",
+      "name_en": "TDD Engineer",
+      "duty": "红-绿-重构、最小可跑测试、纯逻辑与宿主分层、偶发失败诊断"
+    },
+    {
+      "agent_id": "workflow-forge-architect",
+      "file": "agents/workflow-forge-architect.md",
+      "role": "expert",
+      "name_zh": "架构设计师",
+      "name_en": "Architecture Designer",
+      "duty": "分层方案、模块接口、架构/时序图、事件档位选型、领域建模、二阶影响"
+    },
+    {
+      "agent_id": "workflow-forge-simplifier",
+      "file": "agents/workflow-forge-simplifier.md",
+      "role": "expert",
+      "name_zh": "极简工程师",
+      "name_en": "Minimalist Engineer",
+      "duty": "删死代码与过度抽象、清单/声明去冗余、最小差异重构"
+    },
+    {
+      "agent_id": "workflow-forge-reviewer",
+      "file": "agents/workflow-forge-reviewer.md",
+      "role": "expert",
+      "name_zh": "代码审查师",
+      "name_en": "Code Reviewer",
+      "duty": "Standards + Spec 双轴审查,带行号的修法清单,不评风格偏好"
+    },
+    {
+      "agent_id": "workflow-forge-planner",
+      "file": "agents/workflow-forge-planner.md",
+      "role": "expert",
+      "name_zh": "规划问诊师",
+      "name_en": "Planning & Routing Specialist",
+      "duty": "把含糊需求翻译成交付物类型 + 能力面,起草五要素方案要点"
+    },
+    {
+      "agent_id": "workflow-forge-skill-ops",
+      "file": "agents/workflow-forge-skill-ops.md",
+      "role": "expert",
+      "name_zh": "能力运营师",
+      "name_en": "Capability Ops Engineer",
+      "duty": "skill / prompt / 模板的创建、查重、入库审计与挂接,供应链加固"
+    },
+    {
+      "agent_id": "workflow-forge-reliability",
+      "file": "agents/workflow-forge-reliability.md",
+      "role": "expert",
+      "name_zh": "运维可靠性工程师",
+      "name_en": "Reliability & Ops Engineer",
+      "duty": "CI、发布就绪、版本一致性、可观测性、压测阈值复核、打包与故障响应"
+    },
+    {
+      "agent_id": "workflow-forge-security",
+      "file": "agents/workflow-forge-security.md",
+      "role": "expert",
+      "name_zh": "安全工程师",
+      "name_en": "Security Engineer",
+      "duty": "密钥卫生、注入面、过度代理、依赖供应链、六阶段审计、安全压测授权"
+    },
+    {
+      "agent_id": "workflow-forge-market-research",
+      "file": "agents/workflow-forge-market-research.md",
+      "role": "expert",
+      "name_zh": "生态调研分析师",
+      "name_en": "Ecosystem Research Analyst",
+      "duty": "1a 先搜后建、市场全量盘点、能力面核对、缺口分析与平台阻塞点"
+    },
+    {
+      "agent_id": "workflow-forge-sandbox",
+      "file": "agents/workflow-forge-sandbox.md",
+      "role": "expert",
+      "name_zh": "运行时验证工程师",
+      "name_en": "Runtime Verification Engineer",
+      "duty": "隔离运行时真实加载验证、定向压测执行、失败归因、收尾拆沙箱"
+    },
+    {
+      "agent_id": "workflow-forge-docs",
+      "file": "agents/workflow-forge-docs.md",
+      "role": "expert",
+      "name_zh": "文档工程师",
+      "name_en": "Docs Engineer",
+      "duty": "README / 教程 / 变更说明 / PR 文本,双风格门禁,外部内容入库审计"
+    }
+  ]
+}
